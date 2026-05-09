@@ -1,0 +1,7 @@
+{
+  "dataset_path": "data/sample/educational_proteins.csv",
+  "window_size": 5,
+  "model_output_path": "results/metrics/latest_metrics.json",
+  "plot_output_dir": "results/plots",
+  "labels": ["H", "E", "C"]
+}
